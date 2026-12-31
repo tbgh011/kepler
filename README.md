@@ -25,6 +25,7 @@ This helps keep all feedback organized and easy to track.
 - Batch processing with animation export (WebP/GIF)
 - **Planetary de-rotation** — co-add multiple sharpened stacks captured over 20–30 minutes using true oblate-ellipsoid geometry, IAU-2018 pole orientation and JPL Horizons ephemeris, supporting Jupiter (CM II), Saturn (CM III), and Mars (CM I). A **De-rotation LD** control softens the disc limb to suppress bright fringes and dark halos on the stacked result
 - **Image Measurement** — a wireframe (limb, equator, grid, and Saturn's rings) fitted to every frame with F11 or by hand. It measures the disc center, size and the pole's orientation on your sensor, so images need no pre-rotation and drift between frames is corrected. A **Measurement LD** compensation brightens the limb in the preview so the disc edge is easy to see and fit
+- **Hints** — hover over a control or focus it with Tab to see a short hint. A smooth circled-i icon beside some controls opens the hint on click, Enter or Space. The **Show hints** checkbox in the header turns all hints and icons on or off, and Kepler remembers the choice. Warnings, results and values always stay visible
 
 ## Download
 See the [Releases page](https://github.com/tbgh011/kepler/releases) to download the latest version.
@@ -32,30 +33,31 @@ See the [Releases page](https://github.com/tbgh011/kepler/releases) to download 
 ## Requirements
 - Windows 10/11 or Linux (tested on Linux Mint): Python 3.8+
 - macOS Catalina (10.15) and later: Python 3.11+ (installed automatically by the installer)
+- 1920 × 1080 display recommended; the window opens to fit the screen and can shrink to 900 × 700
 - The included installer handles all dependencies automatically
 
 ## Installation
 ### Windows
-Download `kepler_v204.zip`, then right-click it and choose **Extract All**.
+Download `kepler_v300.zip`, then right-click it and choose **Extract All**.
 
-Windows extracts into a new folder named after the zip, so you may end up with `kepler_v204\kepler_v204\` — that is normal. To avoid it, delete the trailing `kepler_v204` from the destination path in the Extract dialog.
+Windows extracts into a new folder named after the zip, so you may end up with `kepler_v300\kepler_v300\` — that is normal. To avoid it, delete the trailing `kepler_v300` from the destination path in the Extract dialog.
 
-Open the extracted `kepler_v204` folder, go to `installer\windows\`, then right-click `install.bat` and choose **Run as administrator**.
+Open the extracted `kepler_v300` folder, go to `installer\windows\`, then right-click `install.bat` and choose **Run as administrator**.
 
 ### Linux
-Download `kepler_v204.zip` to your Downloads folder, then open Terminal and run:
+Download `kepler_v300.zip` to your Downloads folder, then open Terminal and run:
 
 ```bash
 cd ~/Downloads
-unzip kepler_v204.zip
-bash kepler_v204/installer/linux/install.sh
+unzip kepler_v300.zip
+bash kepler_v300/installer/linux/install.sh
 ```
 
 ### macOS
-Download `kepler_v204.zip` — macOS extracts it to `~/Downloads/kepler_v204` automatically. Then open Terminal and run:
+Download `kepler_v300.zip` — macOS extracts it to `~/Downloads/kepler_v300` automatically. Then open Terminal and run:
 
 ```bash
-bash ~/Downloads/kepler_v204/installer/macos/install.sh
+bash ~/Downloads/kepler_v300/installer/macos/install.sh
 ```
 
 A new Terminal window starts in your home folder, so these commands work as typed. If you put the zip somewhere other than Downloads, use that folder instead.
@@ -68,7 +70,7 @@ Full documentation ships inside the download in the `docs/` folder, and is also 
 | Document | Description |
 |----------|-------------|
 | Installation Guide | Step-by-step installation for Windows, macOS, and Linux |
-| User Guide | Interface reference, tab descriptions, practical tips, and a step-by-step guide to FFT denoising |
+| User Guide | Interface reference, using hints, tab descriptions, practical tips, and a step-by-step guide to FFT denoising |
 | Technical Reference | Algorithm details, architecture, API reference |
 | Tutorials | Worked examples for Jupiter, Saturn, and Mars |
 
